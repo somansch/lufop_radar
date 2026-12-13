@@ -242,5 +242,11 @@
                 }
             }
         }
+    },
+    "issues": {
+        "successor": {
+            "title": "Lufop Radar wird nicht mehr gepflegt: bitte auf TomTom umsteigen",
+            "description": "Diese Integration bekommt keine Korrekturen mehr, und ihr Repository wird 2027 geschlossen. Sie läuft weiter, solange Lufop ihr antwortet. Ändert sich dort etwas, fällt sie endgültig aus.\n\nIhr Nachfolger ist **TomTom**, vom selben Autor: die Radare von Lufop mit deinem vorhandenen Schlüssel, dazu TomToms Staus, Sperrungen, Baustellen und Unfälle. Es braucht zusätzlich einen kostenlosen TomTom-API-Schlüssel.\n\nDeine Einträge, Dashboards und Automationen werden nicht übernommen. **Mehr erfahren** führt zur Website: Dort kannst du die Karte von TomTom live im Browser ausprobieren, ohne etwas zu installieren, und findest die Anleitung mit allen Schritten und einer Übersicht, was wem entspricht.\n\nDiese Meldung verschwindet, sobald du die Einträge von Lufop Radar gelöscht hast. Wähle **Ignorieren**, wenn du vorerst bleiben möchtest."
+        }
     }
 }

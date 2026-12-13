@@ -2,6 +2,15 @@
 
 All notable changes to this integration are documented here.
 
+## v2.2.4
+
+The last release. Lufop Radar is no longer maintained, and its repository will be closed in 2027; the successor is [TomTom](https://github.com/somansch/tomtom).
+
+### Added
+- **A repair that says so.** After the update, **Settings → System → Repairs** names the successor once, with a link to [the guide for moving](https://somansch.github.io/tomtom/docs/moving/). It goes away with the last Lufop Radar entry, and can be ignored for good.
+
+Nothing else changes: the integration keeps running for as long as Lufop answers it.
+
 ## v2.2.3
 
 A release of fixes only, from a review of the whole integration. Lufop Radar gets no new features; its successor is [TomTom](https://github.com/somansch/tomtom).

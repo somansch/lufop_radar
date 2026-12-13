@@ -9,7 +9,9 @@
 [![Version](https://img.shields.io/github/v/release/somansch/lufop_radar?style=for-the-badge&label=Version&color=e83ef7)](https://github.com/somansch/lufop_radar/releases/latest) <!-- ha-marketplace:exclude-end -->
 [![Buy me a coffee](https://img.shields.io/badge/-Buy%20me%20a%20%E2%98%95%2F%F0%9F%8D%BA-ff6b6b?style=for-the-badge&logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/ou4lgpvlju)
 
-> **No longer developed.** Its successor is **[TomTom](https://github.com/somansch/tomtom)**, with Lufop's speed cameras built in and TomTom's own jams, closures, roadworks, accidents and road weather in more than 70 countries, blitzer.de's cameras, a route planner on the card and 30 languages. Your Lufop key works there too. Lufop Radar keeps working as it is, but gets no new features.
+> **No longer developed.** Its successor is **[TomTom](https://github.com/somansch/tomtom)**, with Lufop's speed cameras built in and TomTom's own jams, closures, roadworks, accidents and road weather in more than 70 countries, blitzer.de's cameras, a route planner on the card and 30 languages. Your Lufop key works there too. **[Try its card live in your browser](https://somansch.github.io/tomtom/)**, on the roads of a made-up town - the documentation is there too, in 30 languages.
+>
+> Lufop Radar gets no more fixes, and **this repository will be closed in 2027**. An installed version keeps running for as long as Lufop answers it. **[How to move to TomTom](https://somansch.github.io/tomtom/docs/moving/)** ([en français](https://somansch.github.io/tomtom/fr/docs/moving/), [auf Deutsch](https://somansch.github.io/tomtom/de/docs/moving/)) has every step and what corresponds to what.
 
 ## Overview
 
